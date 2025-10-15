@@ -1,0 +1,184 @@
+*{padding:0;margin: 0;}
+
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+}
+.nav_section{
+    background-color:rgb(245, 245, 245);
+    width: 30%;
+    height: 100vh;
+    font-weight: bold;
+    float: left;
+}
+
+.nav_section .logo{
+    font-size: 30px;
+    text-align: center;
+    padding: 50px 0px;
+    color: #4E56C0;
+
+}
+
+nav ul {
+    list-style: none;       
+    padding: 0;             
+    margin: 0;                     
+  }
+  
+  nav ul li {
+    margin: 0 15px;
+    padding: 15px 15px; 
+    margin: 20px;
+    border-radius: 7px; 
+    transition: .7s; 
+  }
+  
+  nav ul li a {
+    color: rgb(95, 95, 95);           
+    text-decoration: none;  
+    padding: 10px 15px;     
+    display: block;         
+  }
+  
+  nav ul li:hover {
+    background-color: #4E56C0;
+  }
+
+  .add_color{
+    color: #4E56C0 !important;
+  }
+
+  nav ul li:hover a {
+    color: white; 
+  }
+
+  nav ul li:hover .add_color{
+    color: white; 
+  }
+ 
+/* Dashboard */
+
+.all_contante{
+  float: right;
+  width: 70%;
+}
+
+.dashnoard .title_section{
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  color: #333333;
+}
+.dashnoard .title_section h2{
+  margin-top: 15px;
+}
+
+.dashnoard .title_section div{
+  background-color: #4E56C0;
+  padding: 20px;
+  border-radius: 7px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+}
+
+
+.cards{
+  display: flex;
+  margin: 30px;
+}
+
+.card{
+  width: auto;
+  border: 1px solid rgb(228, 228, 228);
+  margin: 20px;
+  border-radius: 8px;
+  padding: 5px;
+  height: 270px;
+  cursor: pointer;
+  transition: .5s;
+}
+
+
+.card_img {
+  width: 300px;            
+  border: 1px solid #ccc;  
+  border-radius: 8px;      
+  overflow: hidden;        
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+  font-family: Arial, sans-serif;
+}
+
+.card_img img {
+  width: 100%;             
+  height: auto;            
+  display: block;          
+  border-bottom: 1px solid #eee; 
+  object-fit: cover;       
+}
+
+
+.cards h3{
+  margin-top: 15px;
+  margin-bottom: 20px;
+  color: #555555;
+  margin: 10px;
+}
+
+.cards p{
+  font-size: 15px;
+  color: #a5a5a5;
+  margin: 10px;
+}
+
+
+.card:hover{
+  background-color: #a8aeff;
+  color: #eee;
+}
+
+.card:hover h3{
+  color: white; 
+}
+.card:hover p{
+  color: rgb(228, 228, 228); 
+}
+
+.big_card{
+  padding: 40px;
+}
+
+.bcard_img {
+  height: 200px;            
+  border: 1px solid #ccc;  
+  border-radius: 8px;      
+  overflow: hidden;        
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+  font-family: Arial, sans-serif;
+}
+
+.bcard_img img {
+  width: 100%;             
+  height: auto;            
+  display: block;          
+  border-bottom: 1px solid #eee; 
+  object-fit: cover;       
+}
+
+.bcard{
+  width: 600px;
+  border:1px solid rgb(194, 194, 194);
+  border-radius: 10px;
+  padding:8px
+}
+
+.bcard h3{
+  margin: 10px;
+  color: rgb(68, 68, 68);
+}
+
+.bcard p{
+  margin:10px;
+  color:rgb(212, 212, 212);
+}
